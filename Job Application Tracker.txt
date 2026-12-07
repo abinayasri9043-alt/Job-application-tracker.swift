@@ -1,0 +1,14 @@
+struct JobApplication {
+    var companyName: String
+    var interviewDate: String?
+}
+let job = JobApplication(
+    companyName: "Wipro",
+    interviewDate: nil
+)
+print("Company: \(job.companyName)")
+if let date = job.interviewDate {
+    print("Interview: \(date)")
+} else {
+    print("Interview: Not Scheduled")
+}
